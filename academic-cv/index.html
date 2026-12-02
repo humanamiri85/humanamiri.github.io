@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Human Amiri | Academic CV</title>
+<meta name="description" content="Academic curriculum vitae of Dr. Human Amiri — aerodynamics, propulsion, experimental fluid mechanics, turbulence and CFD.">
+<style>
+  :root{
+    --ink:#1c2430; --muted:#5b6675; --rule:#d9dee5; --accent:#1f4e79; --bg:#fbfbf9; --card:#ffffff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font:16px/1.6 "Source Serif 4","Georgia","Times New Roman",serif}
+  .page{max-width:880px;margin:2.5rem auto;padding:3rem 3.25rem;background:var(--card);
+        border:1px solid var(--rule);border-radius:6px}
+  header{border-bottom:2px solid var(--accent);padding-bottom:1.25rem;margin-bottom:1.5rem}
+  h1{margin:0;font-size:2.1rem;letter-spacing:.01em}
+  .role{margin:.35rem 0 .8rem;font-size:1.05rem;color:var(--muted)}
+  .contact{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--muted)}
+  .contact a{color:var(--accent);text-decoration:none}
+  .contact a:hover{text-decoration:underline}
+  nav{margin-top:.9rem;font:13px system-ui,sans-serif}
+  nav a{color:var(--muted);margin-right:1rem;text-decoration:none}
+  nav a:hover{color:var(--accent)}
+  section{margin:1.9rem 0}
+  h2{font-size:1rem;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);
+     border-bottom:1px solid var(--rule);padding-bottom:.3rem;margin:0 0 .9rem}
+  .entry{display:grid;grid-template-columns:1fr auto;gap:0 1rem;margin-bottom:1rem}
+  .entry .what{font-weight:600}
+  .entry .where{color:var(--muted);font-style:italic}
+  .entry .when{font:14px system-ui,sans-serif;color:var(--muted);white-space:nowrap;text-align:right}
+  .entry ul{grid-column:1/-1;margin:.35rem 0 0;padding-left:1.2rem}
+  .entry li{margin:.15rem 0}
+  ol.pubs{padding-left:1.6rem;margin:0}
+  ol.pubs li{margin:.55rem 0}
+  .me{font-weight:700}
+  .venue{font-style:italic}
+  .doi{font:13px system-ui,sans-serif}
+  .doi a{color:var(--accent)}
+  .tags{display:flex;flex-wrap:wrap;gap:.4rem}
+  .tag{font:13px system-ui,sans-serif;background:#eef3f8;color:var(--accent);padding:.2rem .6rem;border-radius:999px}
+  dl.skills{display:grid;grid-template-columns:11rem 1fr;gap:.4rem 1rem;margin:0}
+  dl.skills dt{font-weight:600}
+  dl.skills dd{margin:0}
+  footer{margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--rule);
+         font:13px system-ui,sans-serif;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+  .print-btn{font:13px system-ui,sans-serif;border:1px solid var(--accent);color:var(--accent);background:none;
+             padding:.3rem .8rem;border-radius:4px;cursor:pointer}
+  @media (max-width:640px){
+    .page{margin:0;padding:1.6rem 1.2rem;border:none;border-radius:0}
+    .entry{grid-template-columns:1fr}
+    .entry .when{text-align:left}
+    dl.skills{grid-template-columns:1fr}
+    dl.skills dt{margin-top:.5rem}
+  }
+  @media print{
+    body{background:#fff;font-size:11pt}
+    .page{margin:0;padding:0;border:none;max-width:none}
+    nav,.print-btn{display:none}
+    a{color:inherit;text-decoration:none}
+    section{break-inside:auto}
+    .entry,ol.pubs li{break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<main class="page">
+
+<header>
+  <h1>Human Amiri, Ph.D.</h1>
+  <p class="role">Assistant Professor, Department of Aeronautical Engineering · Sivas University of Science and Technology<br>
+  Aerodynamics &amp; Propulsion · Experimental Fluid Mechanics · Turbulence · CFD</p>
+  <div class="contact">
+    <span>Ankara, Türkiye</span>
+    <a href="mailto:humanamiri85@gmail.com">humanamiri85@gmail.com</a>
+    <a href="https://www.linkedin.com/in/human-amiri-01abb75" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  <nav>
+    <a href="#research">Research</a><a href="#education">Education</a><a href="#appointments">Appointments</a>
+    <a href="#teaching">Teaching</a><a href="#publications">Publications</a><a href="#skills">Skills</a>
+    <a href="../">Industry profile →</a>
+  </nav>
+</header>
+
+<section id="profile">
+  <h2>Academic Profile</h2>
+  <p>Aerospace researcher and educator with a Ph.D. in Aerospace Engineering (Aerodynamics and Propulsion) from
+  Middle East Technical University. Research combines wind-tunnel experiments and advanced flow diagnostics
+  (PIV, hot-wire anemometry, pressure probing) with CFD and data-driven modelling, with applications to aircraft
+  air intakes, turbulence, and wind energy. Faculty member since 2020, delivering flipped-classroom courses in
+  turbulence modelling, turbomachinery flows and measurement &amp; instrumentation, and supervising graduate research,
+  alongside a parallel role as Lead Design Engineer in aero-propulsion systems at Turkish Aerospace.</p>
+</section>
+
+<section id="research">
+  <h2>Research Interests</h2>
+  <div class="tags">
+    <span class="tag">Experimental aerodynamics</span>
+    <span class="tag">Aircraft air intakes &amp; S-ducts</span>
+    <span class="tag">Supersonic inlets</span>
+    <span class="tag">Turbulence &amp; wake flows</span>
+    <span class="tag">Fractal-grid turbulence</span>
+    <span class="tag">Propulsion &amp; turbomachinery</span>
+    <span class="tag">Wind energy</span>
+    <span class="tag">Meta-modelling &amp; machine learning for engineering</span>
+    <span class="tag">Advanced flow measurement (PIV, CTA)</span>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="entry">
+    <div><div class="what">Ph.D. in Aerospace Engineering (Aerodynamics and Propulsion)</div>
+    <div class="where">Middle East Technical University (METU), Ankara, Türkiye</div></div>
+    <div class="when">2012 – 2018</div>
+    <ul><li>Thesis: Experimental investigation of the turbulent near-wake flow of multiscale (fractal) grids.</li></ul>
+  </div>
+  <div class="entry">
+    <div><div class="what">M.Sc. in Aerospace Engineering (Propulsion)</div>
+    <div class="where">Azad University, Tehran, Iran</div></div>
+    <div class="when">2009 – 2012</div>
+  </div>
+  <div class="entry">
+    <div><div class="what">B.Sc. in Aerospace Engineering</div>
+    <div class="where">Azad University, Tehran, Iran</div></div>
+    <div class="when">2003 – 2009</div>
+  </div>
+</section>
+
+<section id="appointments">
+  <h2>Academic &amp; Research Appointments</h2>
+  <div class="entry">
+    <div><div class="what">Assistant Professor (Faculty Member), Department of Aeronautical Engineering</div>
+    <div class="where">Sivas University of Science and Technology, Sivas, Türkiye</div></div>
+    <div class="when">Jun 2020 – present</div>
+    <ul>
+      <li>Designed and taught undergraduate and graduate courses in turbulence modelling, turbomachinery flows and measurement &amp; instrumentation.</li>
+      <li>Supervised two M.Sc. theses.</li>
+      <li>Introduced flipped-classroom modules that improved student engagement.</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div><div class="what">Scientific Project Expert / Researcher</div>
+    <div class="where">METU Center for Wind Energy (RÜZGEM), Ankara, Türkiye</div></div>
+    <div class="when">Jan 2016 – Jul 2020</div>
+    <ul>
+      <li>Conducted hot-wire anemometry, PIV and pressure-probe experiments in wind-tunnel facilities.</li>
+      <li>Authored research proposals; published in journals and at international conferences.</li>
+    </ul>
+  </div>
+  <h2 style="margin-top:1.6rem">Industry Experience</h2>
+  <div class="entry">
+    <div><div class="what">Lead Design Engineer, Aero-propulsion Systems</div>
+    <div class="where">Turkish Aerospace Industries (TUSAŞ), Ankara, Türkiye</div></div>
+    <div class="when">Aug 2021 – present</div>
+    <ul>
+      <li>Leads design of air-intake components for military and civil aircraft.</li>
+      <li>Developed CAD-to-CFD workflows (Siemens NX → STAR-CCM+) for design optimisation.</li>
+      <li>Coordinates integration of sensors and rakes in air-intake and engine test rigs.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="teaching">
+  <h2>Teaching</h2>
+  <div class="entry">
+    <div><div class="where">Sivas University of Science and Technology</div></div>
+    <div class="when">2020 – present</div>
+    <ul>
+      <li>Turbulence Modeling</li>
+      <li>Turbomachinery Flows</li>
+      <li>Measurement and Instrumentation</li>
+      <li>AE104 Principles of Aeronautical Engineering</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div><div class="what">Graduate supervision</div></div>
+    <div class="when"></div>
+    <ul><li>Two M.Sc. theses supervised to completion.</li></ul>
+  </div>
+</section>
+
+<section id="publications">
+  <h2>Journal Publications</h2>
+  <ol class="pubs">
+    <li><span class="me">Amiri, H.</span>, Küçük, U. C., Küçükoğlu, O., Kuşcu, Y. F., Özdemir, O. V. (2025).
+      Evaluating diverse meta-modeling approaches for predicting performance characteristics of a twin air intake based on experimental data.
+      <span class="venue">Journal of Applied Fluid Mechanics</span>, 18(6).
+      <span class="doi"><a href="https://doi.org/10.47176/jafm.18.6.3171" target="_blank" rel="noopener">doi:10.47176/jafm.18.6.3171</a></span></li>
+    <li><span class="me">Amiri, H.</span>, Küçük, U. C., Kuşcu, Y. F. (2023).
+      Experimental investigation of flow characteristics and performance parameters of a podded aft engine air intake.
+      <span class="venue">Acta Polytechnica</span>, 63(6), 371–382.
+      <span class="doi"><a href="https://doi.org/10.14311/AP.2023.63.0371" target="_blank" rel="noopener">doi:10.14311/AP.2023.63.0371</a></span></li>
+    <li>Çoşkun, Ş., <span class="me">Amiri, H.</span>, Uzol, O., Kurç, Ö. (2017).
+      Experimental investigation of wake flow field and wind comfort characteristics of fractal wind fences.
+      <span class="venue">Journal of Wind Engineering and Industrial Aerodynamics</span>, 168, 32–47.
+      <span class="doi"><a href="https://doi.org/10.1016/j.jweia.2017.05.001" target="_blank" rel="noopener">doi:10.1016/j.jweia.2017.05.001</a></span></li>
+  </ol>
+
+  <h2 style="margin-top:1.6rem">Conference Papers &amp; Presentations</h2>
+  <ol class="pubs">
+    <li>Özdemir, O. V., <span class="me">Amiri, H.</span>, Küçük, U. C. (2023). RAE M2129 S-shaped air intake CFD analysis using OpenFOAM.
+      <span class="venue">10th International Conference on Recent Advances in Air and Space Technologies (RAST 2023)</span>, Istanbul, Türkiye.
+      <span class="doi"><a href="https://doi.org/10.1109/RAST57548.2023.10197883" target="_blank" rel="noopener">doi:10.1109/RAST57548.2023.10197883</a></span></li>
+    <li>Özdemir, O. V., Kaya, O., <span class="me">Amiri, H.</span>, Zontul, M. (2021). Conceptual and preliminary design of an unmanned aerial vehicle using machine learning.
+      <span class="venue">11th Ankara International Aerospace Conference (AIAC)</span>, METU, Ankara, Türkiye.</li>
+    <li>Karaca, M., <span class="me">Amiri, H.</span>, Ak, M. A., Uzol, O. (2020). Experimental and numerical investigation of fractal grid generated near field wake flow.
+      <span class="venue">Proceedings of IConACES 2020</span>.</li>
+    <li>Perçin, M., Yazdanpanah, M., <span class="me">Amiri, H.</span>, van de Meerendonk, R., van Oudheusden, B. (2019). Flow field characteristics of translating and revolving flexible wings.
+      <span class="venue">13th International Symposium on Particle Image Velocimetry (ISPIV)</span>, Munich, Germany.</li>
+    <li><span class="me">Amiri Hazaveh, H.</span>, Bay, A., Aysan, M. S., Yanık, T., Yazdanpanah, M., Yığılı, I., Yağmur, A. S., Perçin, M., Uzol, O. (2019). Comparison of wake models with porous disc wake profile measurements.
+      <span class="venue">Wind Energy Science Conference (WESC)</span>, University College Cork, Ireland.</li>
+    <li>Uluocak, S., <span class="me">Amiri Hazaveh, H.</span>, Perçin, M., Akpolat, M. T., Uzol, O. (2018). Experimental investigation of the effects of different helicopter rotor tip geometries on aerodynamic performance and tip vortex characteristics.
+      <span class="venue">44th European Rotorcraft Forum (ERF 2018)</span>, Delft, The Netherlands.</li>
+    <li><span class="me">Amiri Hazaveh, H.</span>, Uzol, O. (2017). Experimental study on the near wake flow characteristics of fractal turbulence grids.
+      <span class="venue">Wind Energy Science Conference (WESC)</span>, Technical University of Denmark, Lyngby.</li>
+    <li><span class="me">Amiri Hazaveh, H.</span>, Uzol, O. (2015). PIV study of wall-bounded fractal-grid-generated turbulence.
+      <span class="venue">11th EAWE PhD Seminar on Wind Energy in Europe</span>, Stuttgart, Germany.</li>
+  </ol>
+</section>
+
+<section id="skills">
+  <h2>Research Methods &amp; Skills</h2>
+  <dl class="skills">
+    <dt>Experimental</dt><dd>Planar, stereo and time-resolved PIV; single- and X-wire hot-wire anemometry; pressure probing and rakes; wind-tunnel testing; force measurements</dd>
+    <dt>Numerical</dt><dd>STAR-CCM+, OpenFOAM, ANSYS Fluent — RANS, URANS, LES and hybrid RANS–LES; compressible flows</dd>
+    <dt>Data &amp; analysis</dt><dd>Python, MATLAB, Tecplot, ParaView; spectral analysis, POD; design of experiments, meta-modelling, machine learning</dd>
+    <dt>Academic</dt><dd>Curriculum design, flipped-classroom teaching, thesis supervision, research-proposal writing, team leadership</dd>
+    <dt>Languages</dt><dd>Persian (native), English, Turkish</dd>
+  </dl>
+</section>
+
+<section id="certificates">
+  <h2>Certificates &amp; Training</h2>
+  <div class="entry"><div><div class="what">Wind Energy</div><div class="where">DTU (Coursera)</div></div><div class="when">2019</div></div>
+  <div class="entry"><div><div class="what">Advanced PIV</div><div class="where">Dantec Dynamics</div></div><div class="when">2015</div></div>
+</section>
+
+<section id="references">
+  <h2>References</h2>
+  <p>Available upon request.</p>
+</section>
+
+<footer>
+  <span>© 2026 Human Amiri · Academic CV</span>
+  <button class="print-btn" onclick="window.print()">Print / Save as PDF</button>
+</footer>
+
+</main>
+</body>
+</html>
